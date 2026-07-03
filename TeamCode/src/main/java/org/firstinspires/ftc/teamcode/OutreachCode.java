@@ -42,7 +42,7 @@ public class OutreachCode extends OpMode {
     @Override
     public void loop() {
 
-        double axial = -gamepad1.left_stick_y;
+        double axial = gamepad1.left_stick_y;
 
         double lateral = 0.0;
         if (gamepad1.dpad_right) {
@@ -51,7 +51,7 @@ public class OutreachCode extends OpMode {
             lateral = 1.0;
         }
 
-        double yaw = -gamepad1.left_stick_x;
+        double yaw = -gamepad1.right_stick_x;
 
         double deadzone = 0.05;
         axial = Math.abs(axial) > deadzone ? axial : 0.0;
